@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday, Sabrina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,300;1,9..144,600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<header class="hero" id="hero">
+  <p class="date">4 December</p>
+  <h1><span class="l1">Happy Birthday,</span><span class="l2">Sabrina</span></h1>
+  <p class="full">Sabrina Islam Fiha</p>
+  <p class="status" id="status"></p>
+  <p class="hint">Tap anywhere in the sky</p>
+  <a class="down" href="#cake" aria-label="Scroll to the cake">&#8595;</a>
+</header>
+
+<section class="cake-sec" id="cake">
+  <h2>Before anything else, a wish.</h2>
+  <div class="cake" id="cakeBox">
+    <div class="candles" id="candles"></div>
+    <div class="tier t1"></div><div class="tier t2"></div><div class="tier t3"></div>
+    <div class="plate"></div>
+  </div>
+  <button class="btn" id="wish">Blow out the candles</button>
+  <p class="wish-text" id="wishText" aria-live="polite"></p>
+</section>
+
+<section class="notes-sec">
+  <h2>Six little notes, just for you.</h2>
+  <p class="sub">Tap a card to open it.</p>
+  <div class="notes" id="notes"></div>
+</section>
+
+<section class="letter-sec">
+  <div class="letter" id="letter" aria-live="polite">
+    <p class="typed" id="typed"></p>
+    <p class="sign" id="sign">Forever yours, Shuvo</p>
+  </div>
+  <button class="btn ghost" id="music">Play the birthday song</button>
+</section>
+
+<footer>Made with love, for Sabrina's day.</footer>
+<script src="script.js"></script>
+</body>
+</html>
